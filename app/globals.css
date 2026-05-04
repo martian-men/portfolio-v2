@@ -1,26 +1,949 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #07042a;
+  --foreground: #ffffff;
+  --color-muted-violet-blue-100: #413c8a;
+  --color-muted-violet-blue-80: #413c8a;
+  --color-muted-violet-blue-60: #413c8a;
+  --color-muted-violet-blue-20: #413c8a;
+  --color-dark-magenta-100: #641478;
+  --color-dark-magenta-80: #641478;
+  --color-dark-magenta-60: #641478;
+  --color-dark-magenta-40: #641478;
+  --color-dark-magenta-20: #641478;
+  --color-neon-purple-100: #ea62ff;
+  --color-neon-purple-80: #ea62ff;
+  --color-neon-purple-60: #ea62ff;
+  --color-neon-purple-40: #ea62ff;
+  --color-neon-purple-20: #ea62ff;
+  --color-bright-cyan-glow-100: #6cdbf0;
+  --color-bright-cyan-glow-80: #6cdbf0;
+  --color-bright-cyan-glow-60: #6cdbf0;
+  --color-bright-cyan-glow-40: #6cdbf0;
+  --color-bright-cyan-glow-20: #6cdbf0;
+  --color-deep-electric-blue-100: #1e308a;
+  --color-deep-electric-blue-80: #1e308a;
+  --color-deep-electric-blue-60: #1e308a;
+  --color-deep-electric-blue-40: #1e308a;
+  --color-deep-electric-blue-20: #1e308a;
+  --color-midnight-blue-100: #13125d;
+  --color-midnight-blue-80: #13125d;
+  --color-midnight-blue-60: #13125d;
+  --color-midnight-blue-40: #13125d;
+  --color-midnight-blue-20: #13125d;
+  --color-background-80: #07042a;
+  --color-background-60: #07042a;
+  --color-background-40: #07042a;
+  --color-background-20: #07042a;
+  --color-black-100: #000000;
+  --color-black-80: #000000;
+  --color-black-60: #000000;
+  --color-black-40: #000000;
+  --color-black-20: #000000;
+  --color-white: #ffffff;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-muted-violet-blue-100: var(--color-muted-violet-blue-100);
+  --color-muted-violet-blue-80: var(--color-muted-violet-blue-80);
+  --color-muted-violet-blue-60: var(--color-muted-violet-blue-60);
+  --color-muted-violet-blue-20: var(--color-muted-violet-blue-20);
+  --color-dark-magenta-100: var(--color-dark-magenta-100);
+  --color-dark-magenta-80: var(--color-dark-magenta-80);
+  --color-dark-magenta-60: var(--color-dark-magenta-60);
+  --color-dark-magenta-40: var(--color-dark-magenta-40);
+  --color-dark-magenta-20: var(--color-dark-magenta-20);
+  --color-neon-purple-100: var(--color-neon-purple-100);
+  --color-neon-purple-80: var(--color-neon-purple-80);
+  --color-neon-purple-60: var(--color-neon-purple-60);
+  --color-neon-purple-40: var(--color-neon-purple-40);
+  --color-neon-purple-20: var(--color-neon-purple-20);
+  --color-bright-cyan-glow-100: var(--color-bright-cyan-glow-100);
+  --color-bright-cyan-glow-80: var(--color-bright-cyan-glow-80);
+  --color-bright-cyan-glow-60: var(--color-bright-cyan-glow-60);
+  --color-bright-cyan-glow-40: var(--color-bright-cyan-glow-40);
+  --color-bright-cyan-glow-20: var(--color-bright-cyan-glow-20);
+  --color-deep-electric-blue-100: var(--color-deep-electric-blue-100);
+  --color-deep-electric-blue-80: var(--color-deep-electric-blue-80);
+  --color-deep-electric-blue-60: var(--color-deep-electric-blue-60);
+  --color-deep-electric-blue-40: var(--color-deep-electric-blue-40);
+  --color-deep-electric-blue-20: var(--color-deep-electric-blue-20);
+  --color-midnight-blue-100: var(--color-midnight-blue-100);
+  --color-midnight-blue-80: var(--color-midnight-blue-80);
+  --color-midnight-blue-60: var(--color-midnight-blue-60);
+  --color-midnight-blue-40: var(--color-midnight-blue-40);
+  --color-midnight-blue-20: var(--color-midnight-blue-20);
+  --color-background-80: var(--color-background-80);
+  --color-background-60: var(--color-background-60);
+  --color-background-40: var(--color-background-40);
+  --color-background-20: var(--color-background-20);
+  --color-black-100: var(--color-black-100);
+  --color-black-80: var(--color-black-80);
+  --color-black-60: var(--color-black-60);
+  --color-black-40: var(--color-black-40);
+  --color-black-20: var(--color-black-20);
+  --color-white: var(--color-white);
+  --font-sans: var(--font-space-mono);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-space-mono: var(--font-space-mono);
+  --font-title: var(--font-press-start-2p);
+  --text-title-96: 96px;
+  --text-title-96--line-height: 1;
+  --text-title-64: 64px;
+  --text-title-64--line-height: 1;
+  --text-title-48: 48px;
+  --text-title-48--line-height: 1;
+  --text-title-40: 40px;
+  --text-title-40--line-height: 1;
+  --text-title-36: 36px;
+  --text-title-36--line-height: 1;
+  --text-title-32: 32px;
+  --text-title-32--line-height: 1;
+  --text-title-28: 28px;
+  --text-title-28--line-height: 1;
+  --text-title-24: 24px;
+  --text-title-24--line-height: 1;
+  --text-title-20: 20px;
+  --text-title-20--line-height: 1;
+  --text-body-24: 24px;
+  --text-body-24--line-height: 1;
+  --text-body-20: 20px;
+  --text-body-20--line-height: 1;
+  --text-body-16: 16px;
+  --text-body-16--line-height: 1;
+  --text-body-14: 14px;
+  --text-body-14--line-height: 1;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-space-mono), Arial, Helvetica, sans-serif;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+body::before {
+  z-index: 0;
+  opacity: 0.34;
+  background:
+    linear-gradient(
+        90deg,
+        transparent 0,
+        transparent calc(100% - 1px),
+        color-mix(in srgb, var(--color-bright-cyan-glow-100) 10%, transparent) calc(100% - 1px),
+        color-mix(in srgb, var(--color-bright-cyan-glow-100) 10%, transparent) 100%
+      )
+      0 0 / 32px 32px,
+    linear-gradient(
+        180deg,
+        transparent 0,
+        transparent calc(100% - 1px),
+        color-mix(in srgb, var(--color-neon-purple-100) 8%, transparent) calc(100% - 1px),
+        color-mix(in srgb, var(--color-neon-purple-100) 8%, transparent) 100%
+      )
+      0 0 / 32px 32px,
+    radial-gradient(
+        circle at 20% 20%,
+        color-mix(in srgb, var(--color-bright-cyan-glow-100) 8%, transparent) 0,
+        transparent 28%
+      ),
+    radial-gradient(
+        circle at 78% 28%,
+        color-mix(in srgb, var(--color-neon-purple-100) 7%, transparent) 0,
+        transparent 24%
+      );
+  animation: pixel-grid-drift 26s steps(52, end) infinite;
+}
+
+body::after {
+  z-index: 0;
+  opacity: 1;
+  background:
+    linear-gradient(color-mix(in srgb, var(--color-white) 92%, transparent), color-mix(in srgb, var(--color-white) 92%, transparent)) 96px 96px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-bright-cyan-glow-100) 96%, transparent), color-mix(in srgb, var(--color-bright-cyan-glow-100) 96%, transparent)) calc(50% - 128px) 224px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-white) 78%, transparent), color-mix(in srgb, var(--color-white) 78%, transparent)) calc(50% - 32px) 128px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-neon-purple-100) 92%, transparent), color-mix(in srgb, var(--color-neon-purple-100) 92%, transparent)) calc(50% + 96px) 160px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-bright-cyan-glow-100) 82%, transparent), color-mix(in srgb, var(--color-bright-cyan-glow-100) 82%, transparent)) calc(50% + 192px) calc(100% - 192px) / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-white) 88%, transparent), color-mix(in srgb, var(--color-white) 88%, transparent)) calc(100% - 128px) calc(100% - 224px) / 3px 3px no-repeat;
+  filter:
+    drop-shadow(0 0 10px color-mix(in srgb, var(--color-bright-cyan-glow-100) 72%, transparent))
+    drop-shadow(0 0 6px color-mix(in srgb, var(--color-white) 36%, transparent));
+  animation: pixel-dot-track-a 8s steps(8, end) infinite;
+}
+
+@keyframes pixel-letter-wave {
+  0%,
+  16%,
+  18%,
+  44%,
+  46%,
+  72%,
+  74%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    text-shadow:
+      2px 0 0 var(--color-black-100),
+      0 2px 0 var(--color-muted-violet-blue-100);
+  }
+
+  17% {
+    transform: translate3d(-1px, 0, 0);
+    text-shadow:
+      3px 0 0 var(--color-black-100),
+      -1px 0 0 var(--color-bright-cyan-glow-100),
+      0 2px 0 var(--color-neon-purple-100);
+  }
+
+  45% {
+    transform: translate3d(0, -2px, 0);
+    text-shadow:
+      2px 0 0 var(--color-black-100),
+      1px 0 0 var(--color-neon-purple-100),
+      0 3px 0 var(--color-bright-cyan-glow-100);
+  }
+
+  73% {
+    transform: translate3d(1px, -3px, 0);
+    text-shadow:
+      1px 0 0 var(--color-black-100),
+      2px 0 0 var(--color-neon-purple-100),
+      -1px 0 0 var(--color-bright-cyan-glow-100),
+      0 3px 0 var(--color-bright-cyan-glow-100);
+  }
+}
+
+@keyframes pixel-grid-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  25% {
+    transform: translate3d(-8px, 4px, 0);
+  }
+
+  50% {
+    transform: translate3d(-16px, 10px, 0);
+  }
+
+  75% {
+    transform: translate3d(-8px, 14px, 0);
+  }
+
+  100% {
+    transform: translate3d(0, 20px, 0);
+  }
+}
+
+@keyframes pixel-sparkle-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.28;
+  }
+
+  30% {
+    transform: translate3d(10px, -6px, 0);
+    opacity: 0.38;
+  }
+
+  60% {
+    transform: translate3d(-12px, 8px, 0);
+    opacity: 0.46;
+  }
+
+  100% {
+    transform: translate3d(8px, 16px, 0);
+    opacity: 0.3;
+  }
+}
+
+@keyframes pixel-dot-track-a {
+  0% {
+    background-position:
+      96px 96px,
+      calc(50% - 128px) 224px,
+      calc(50% + 96px) 160px,
+      calc(100% - 128px) calc(100% - 224px);
+    opacity: 0.28;
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-bright-cyan-glow-100) 30%, transparent));
+  }
+
+  12.5% {
+    background-position:
+      128px 96px,
+      calc(50% - 96px) 224px,
+      calc(50% + 96px) 192px,
+      calc(100% - 128px) calc(100% - 192px);
+    opacity: 0.82;
+    filter: drop-shadow(0 0 12px color-mix(in srgb, var(--color-bright-cyan-glow-100) 64%, transparent));
+  }
+
+  25% {
+    background-position:
+      128px 128px,
+      calc(50% - 96px) 192px,
+      calc(50% + 64px) 192px,
+      calc(100% - 160px) calc(100% - 192px);
+    opacity: 0.36;
+    filter: drop-shadow(0 0 7px color-mix(in srgb, var(--color-white) 32%, transparent));
+  }
+
+  37.5% {
+    background-position:
+      160px 128px,
+      calc(50% - 96px) 160px,
+      calc(50% + 64px) 224px,
+      calc(100% - 160px) calc(100% - 160px);
+    opacity: 0.96;
+    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--color-bright-cyan-glow-100) 76%, transparent));
+  }
+
+  50% {
+    background-position:
+      160px 160px,
+      calc(50% - 64px) 160px,
+      calc(50% + 32px) 224px,
+      calc(100% - 192px) calc(100% - 160px);
+    opacity: 0.24;
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--color-neon-purple-100) 22%, transparent));
+  }
+
+  62.5% {
+    background-position:
+      192px 160px,
+      calc(50% - 64px) 128px,
+      calc(50% + 32px) 256px,
+      calc(100% - 192px) calc(100% - 128px);
+    opacity: 0.9;
+    filter: drop-shadow(0 0 13px color-mix(in srgb, var(--color-neon-purple-100) 68%, transparent));
+  }
+
+  75% {
+    background-position:
+      192px 192px,
+      calc(50% - 32px) 128px,
+      calc(50% + 32px) 288px,
+      calc(100% - 224px) calc(100% - 128px);
+    opacity: 0.3;
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-bright-cyan-glow-100) 28%, transparent));
+  }
+
+  87.5% {
+    background-position:
+      224px 192px,
+      calc(50% - 32px) 96px,
+      calc(50% + 64px) 288px,
+      calc(100% - 224px) calc(100% - 96px);
+    opacity: 0.94;
+    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--color-white) 74%, transparent));
+  }
+
+  100% {
+    background-position:
+      96px 96px,
+      calc(50% - 128px) 224px,
+      calc(50% + 96px) 160px,
+      calc(100% - 128px) calc(100% - 224px);
+    opacity: 0.28;
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-bright-cyan-glow-100) 30%, transparent));
+  }
+}
+
+@keyframes pixel-dot-track-b {
+  0% {
+    background-position:
+      160px 288px,
+      calc(50% - 32px) 320px,
+      calc(50% + 160px) calc(100% - 256px),
+      calc(100% - 224px) calc(100% - 128px);
+    opacity: 0.34;
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--color-neon-purple-100) 24%, transparent));
+  }
+
+  12.5% {
+    background-position:
+      160px 256px,
+      calc(50% - 32px) 288px,
+      calc(50% + 192px) calc(100% - 256px),
+      calc(100% - 224px) calc(100% - 160px);
+    opacity: 0.88;
+    filter: drop-shadow(0 0 12px color-mix(in srgb, var(--color-neon-purple-100) 70%, transparent));
+  }
+
+  25% {
+    background-position:
+      192px 256px,
+      calc(50% + 0px) 288px,
+      calc(50% + 192px) calc(100% - 224px),
+      calc(100% - 256px) calc(100% - 160px);
+    opacity: 0.26;
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-white) 26%, transparent));
+  }
+
+  37.5% {
+    background-position:
+      192px 224px,
+      calc(50% + 0px) 256px,
+      calc(50% + 224px) calc(100% - 224px),
+      calc(100% - 256px) calc(100% - 192px);
+    opacity: 0.94;
+    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--color-bright-cyan-glow-100) 72%, transparent));
+  }
+
+  50% {
+    background-position:
+      224px 224px,
+      calc(50% + 32px) 256px,
+      calc(50% + 224px) calc(100% - 192px),
+      calc(100% - 288px) calc(100% - 192px);
+    opacity: 0.32;
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-neon-purple-100) 24%, transparent));
+  }
+
+  62.5% {
+    background-position:
+      224px 192px,
+      calc(50% + 32px) 224px,
+      calc(50% + 256px) calc(100% - 192px),
+      calc(100% - 288px) calc(100% - 224px);
+    opacity: 0.9;
+    filter: drop-shadow(0 0 13px color-mix(in srgb, var(--color-white) 68%, transparent));
+  }
+
+  75% {
+    background-position:
+      256px 192px,
+      calc(50% + 64px) 224px,
+      calc(50% + 256px) calc(100% - 160px),
+      calc(100% - 320px) calc(100% - 224px);
+    opacity: 0.24;
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--color-bright-cyan-glow-100) 22%, transparent));
+  }
+
+  87.5% {
+    background-position:
+      256px 160px,
+      calc(50% + 64px) 192px,
+      calc(50% + 288px) calc(100% - 160px),
+      calc(100% - 320px) calc(100% - 256px);
+    opacity: 0.98;
+    filter: drop-shadow(0 0 15px color-mix(in srgb, var(--color-neon-purple-100) 74%, transparent));
+  }
+
+  100% {
+    background-position:
+      160px 288px,
+      calc(50% - 32px) 320px,
+      calc(50% + 160px) calc(100% - 256px),
+      calc(100% - 224px) calc(100% - 128px);
+    opacity: 0.34;
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--color-neon-purple-100) 24%, transparent));
+  }
+}
+
+@keyframes pixel-dot-track-c {
+  0% {
+    background-position:
+      96px calc(100% - 160px),
+      calc(50% - 160px) 96px,
+      calc(50% + 32px) calc(100% - 320px),
+      calc(50% + 224px) 128px;
+    opacity: 0.22;
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--color-bright-cyan-glow-100) 20%, transparent));
+  }
+
+  12.5% {
+    background-position:
+      128px calc(100% - 160px),
+      calc(50% - 128px) 128px,
+      calc(50% + 32px) calc(100% - 288px),
+      calc(50% + 224px) 160px;
+    opacity: 0.9;
+    filter: drop-shadow(0 0 13px color-mix(in srgb, var(--color-white) 72%, transparent));
+  }
+
+  25% {
+    background-position:
+      128px calc(100% - 192px),
+      calc(50% - 128px) 160px,
+      calc(50% + 64px) calc(100% - 288px),
+      calc(50% + 256px) 160px;
+    opacity: 0.34;
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-neon-purple-100) 26%, transparent));
+  }
+
+  37.5% {
+    background-position:
+      160px calc(100% - 192px),
+      calc(50% - 96px) 160px,
+      calc(50% + 64px) calc(100% - 256px),
+      calc(50% + 256px) 192px;
+    opacity: 0.94;
+    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--color-bright-cyan-glow-100) 78%, transparent));
+  }
+
+  50% {
+    background-position:
+      160px calc(100% - 224px),
+      calc(50% - 96px) 192px,
+      calc(50% + 96px) calc(100% - 256px),
+      calc(50% + 288px) 192px;
+    opacity: 0.28;
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--color-white) 22%, transparent));
+  }
+
+  62.5% {
+    background-position:
+      192px calc(100% - 224px),
+      calc(50% - 64px) 192px,
+      calc(50% + 96px) calc(100% - 224px),
+      calc(50% + 288px) 224px;
+    opacity: 0.92;
+    filter: drop-shadow(0 0 14px color-mix(in srgb, var(--color-neon-purple-100) 72%, transparent));
+  }
+
+  75% {
+    background-position:
+      192px calc(100% - 256px),
+      calc(50% - 64px) 224px,
+      calc(50% + 128px) calc(100% - 224px),
+      calc(50% + 320px) 224px;
+    opacity: 0.24;
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--color-bright-cyan-glow-100) 20%, transparent));
+  }
+
+  87.5% {
+    background-position:
+      224px calc(100% - 256px),
+      calc(50% - 32px) 224px,
+      calc(50% + 128px) calc(100% - 192px),
+      calc(50% + 320px) 256px;
+    opacity: 0.98;
+    filter: drop-shadow(0 0 15px color-mix(in srgb, var(--color-white) 80%, transparent));
+  }
+
+  100% {
+    background-position:
+      96px calc(100% - 160px),
+      calc(50% - 160px) 96px,
+      calc(50% + 32px) calc(100% - 320px),
+      calc(50% + 224px) 128px;
+    opacity: 0.22;
+    filter: drop-shadow(0 0 5px color-mix(in srgb, var(--color-bright-cyan-glow-100) 20%, transparent));
+  }
+}
+
+@keyframes pixel-button-idle-shell {
+  0%,
+  26%,
+  28%,
+  68%,
+  70%,
+  100% {
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+  }
+
+  27% {
+    transform: translate3d(0, -1px, 0) scale3d(1, 1, 1);
+  }
+
+  69% {
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+  }
+}
+
+@keyframes pixel-button-idle-face {
+  0%,
+  26%,
+  28%,
+  68%,
+  70%,
+  100% {
+    box-shadow:
+      -2px 0 0 0 var(--color-white),
+      2px 0 0 0 var(--color-black-100),
+      0 -2px 0 0 var(--color-bright-cyan-glow-100),
+      0 3px 0 0 var(--color-muted-violet-blue-100),
+      inset 0 2px 0 0 color-mix(in srgb, var(--color-white) 16%, transparent);
+  }
+
+  27% {
+    box-shadow:
+      -2px 0 0 0 var(--color-white),
+      2px 0 0 0 var(--color-black-100),
+      0 -2px 0 0 var(--color-neon-purple-100),
+      0 3px 0 0 var(--color-dark-magenta-100),
+      inset 0 2px 0 0 color-mix(in srgb, var(--color-bright-cyan-glow-100) 24%, transparent);
+  }
+
+  69% {
+    box-shadow:
+      -2px 0 0 0 var(--color-white),
+      2px 0 0 0 var(--color-black-100),
+      0 -2px 0 0 var(--color-bright-cyan-glow-100),
+      0 3px 0 0 var(--color-neon-purple-100),
+      inset 0 2px 0 0 color-mix(in srgb, var(--color-neon-purple-100) 22%, transparent);
+  }
+}
+
+@keyframes pixel-button-idle-chroma {
+  0%,
+  26%,
+  28%,
+  68%,
+  70%,
+  100% {
+    background-color: var(--color-deep-electric-blue-100);
+    color: var(--color-white);
+  }
+
+  27% {
+    background-color: color-mix(
+      in srgb,
+      var(--color-deep-electric-blue-100) 64%,
+      var(--color-neon-purple-100) 36%
+    );
+    color: color-mix(in srgb, var(--color-white) 76%, var(--color-bright-cyan-glow-100) 24%);
+  }
+
+  69% {
+    background-color: color-mix(
+      in srgb,
+      var(--color-deep-electric-blue-100) 60%,
+      var(--color-bright-cyan-glow-100) 40%
+    );
+    color: color-mix(in srgb, var(--color-white) 74%, var(--color-neon-purple-100) 26%);
+  }
+}
+
+@keyframes nav-item-glitch-shift {
+  0%,
+  16%,
+  18%,
+  56%,
+  58%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    text-shadow:
+      0 0 0 transparent,
+      0 0 0 transparent;
+  }
+
+  17% {
+    transform: translate3d(-1px, 0, 0);
+    text-shadow:
+      2px 0 0 color-mix(in srgb, var(--color-neon-purple-100) 88%, transparent),
+      -2px 0 0 color-mix(in srgb, var(--color-bright-cyan-glow-100) 92%, transparent);
+  }
+
+  57% {
+    transform: translate3d(1px, -1px, 0);
+    text-shadow:
+      -1px 0 0 color-mix(in srgb, var(--color-neon-purple-100) 85%, transparent),
+      2px 0 0 color-mix(in srgb, var(--color-bright-cyan-glow-100) 92%, transparent);
+  }
+}
+
+@keyframes nav-item-glitch-layer-a {
+  0%,
+  16%,
+  18%,
+  56%,
+  58%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+
+  17% {
+    transform: translate3d(2px, -1px, 0);
+    opacity: 0.9;
+  }
+
+  57% {
+    transform: translate3d(-1px, 1px, 0);
+    opacity: 0.75;
+  }
+}
+
+@keyframes nav-item-glitch-layer-b {
+  0%,
+  16%,
+  18%,
+  56%,
+  58%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+
+  17% {
+    transform: translate3d(-2px, 1px, 0);
+    opacity: 0.7;
+  }
+
+  57% {
+    transform: translate3d(1px, -1px, 0);
+    opacity: 0.85;
+  }
+}
+
+@keyframes idle-icon-glitch {
+  0%,
+  20%,
+  22%,
+  62%,
+  64%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    filter:
+      drop-shadow(0 0 0 transparent)
+      drop-shadow(0 0 0 transparent);
+  }
+
+  21% {
+    transform: translate3d(-1px, 0, 0);
+    filter:
+      drop-shadow(2px 0 0 var(--color-neon-purple-100))
+      drop-shadow(-2px 0 0 var(--color-bright-cyan-glow-100));
+  }
+
+  63% {
+    transform: translate3d(1px, -1px, 0);
+    filter:
+      drop-shadow(-1px 0 0 var(--color-neon-purple-100))
+      drop-shadow(2px 0 0 var(--color-bright-cyan-glow-100));
+  }
+}
+
+@keyframes portrait-rect-glitch-a {
+  0%,
+  8%,
+  10%,
+  100% {
+    height: 75%;
+  }
+
+  8.5% {
+    height: 68.5%;
+  }
+
+  9% {
+    height: 81.5%;
+  }
+
+  9.5% {
+    height: 72.5%;
+  }
+}
+
+@keyframes portrait-rect-glitch-b {
+  0%,
+  34%,
+  36%,
+  100% {
+    height: 90%;
+  }
+
+  34.5% {
+    height: 83%;
+  }
+
+  35% {
+    height: 94%;
+  }
+
+  35.5% {
+    height: 87%;
+  }
+}
+
+@keyframes portrait-rect-glitch-c {
+  0%,
+  68%,
+  70%,
+  100% {
+    height: 40%;
+  }
+
+  68.5% {
+    height: 34%;
+  }
+
+  69% {
+    height: 46%;
+  }
+
+  69.5% {
+    height: 37.5%;
+  }
+}
+
+.pixel-title-animate {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.pixel-title-letter {
+  display: inline-block;
+  animation: pixel-letter-wave 4.8s steps(2, end) infinite;
+  animation-delay: calc(var(--pixel-index) * 140ms);
+  will-change: transform, text-shadow;
+}
+
+.pixel-button-idle-shell {
+  animation: pixel-button-idle-shell 4.2s steps(2, end) infinite;
+  will-change: transform;
+}
+
+.pixel-button-idle-face {
+  animation: pixel-button-idle-face 4.2s steps(2, end) infinite;
+  will-change: box-shadow;
+}
+
+.pixel-button-idle-chroma {
+  animation: pixel-button-idle-chroma 4.2s steps(2, end) infinite;
+  will-change: background-color, color;
+}
+
+.pixel-button-idle-shell:hover,
+.pixel-button-idle-shell:focus-within,
+.pixel-button-idle-shell:active,
+.pixel-button-idle-shell:hover .pixel-button-idle-face,
+.pixel-button-idle-shell:focus-within .pixel-button-idle-face,
+.pixel-button-idle-shell:active .pixel-button-idle-face,
+.pixel-button-idle-shell:hover .pixel-button-idle-chroma,
+.pixel-button-idle-shell:focus-within .pixel-button-idle-chroma,
+.pixel-button-idle-shell:active .pixel-button-idle-chroma {
+  animation-play-state: paused;
+}
+
+.nav-item-glitch {
+  position: relative;
+  display: inline-block;
+  animation: nav-item-glitch-shift 3.8s steps(2, end) infinite;
+  will-change: transform, text-shadow;
+}
+
+.nav-item-glitch::before,
+.nav-item-glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.nav-item-glitch::before {
+  color: var(--color-neon-purple-100);
+  animation: nav-item-glitch-layer-a 3.8s steps(2, end) infinite;
+}
+
+.nav-item-glitch::after {
+  color: var(--color-bright-cyan-glow-100);
+  animation: nav-item-glitch-layer-b 3.8s steps(2, end) infinite;
+}
+
+.idle-icon-glitch {
+  animation: idle-icon-glitch 4.4s steps(2, end) infinite;
+  will-change: transform, filter;
+}
+
+.group:hover .idle-icon-glitch,
+.group:focus-visible .idle-icon-glitch,
+.group:active .idle-icon-glitch,
+.group:focus-within .idle-icon-glitch {
+  animation-play-state: paused;
+}
+
+.portrait-rect-glitch {
+  will-change: height;
+}
+
+.portrait-rect-glitch-a {
+  animation: portrait-rect-glitch-a 5s steps(2, end) infinite;
+}
+
+.portrait-rect-glitch-b {
+  animation: portrait-rect-glitch-b 5s steps(2, end) infinite;
+}
+
+.portrait-rect-glitch-c {
+  animation: portrait-rect-glitch-c 5s steps(2, end) infinite;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+}
+
+main::before,
+main::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+main::before {
+  opacity: 1;
+  background:
+    linear-gradient(color-mix(in srgb, var(--color-neon-purple-100) 92%, transparent), color-mix(in srgb, var(--color-neon-purple-100) 92%, transparent)) 160px 288px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-bright-cyan-glow-100) 96%, transparent), color-mix(in srgb, var(--color-bright-cyan-glow-100) 96%, transparent)) calc(50% - 32px) 320px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-white) 82%, transparent), color-mix(in srgb, var(--color-white) 82%, transparent)) calc(50% + 48px) 256px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-white) 90%, transparent), color-mix(in srgb, var(--color-white) 90%, transparent)) calc(50% + 160px) calc(100% - 256px) / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-neon-purple-100) 84%, transparent), color-mix(in srgb, var(--color-neon-purple-100) 84%, transparent)) calc(100% - 320px) calc(100% - 160px) / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-neon-purple-100) 90%, transparent), color-mix(in srgb, var(--color-neon-purple-100) 90%, transparent)) calc(100% - 224px) calc(100% - 128px) / 3px 3px no-repeat;
+  filter:
+    drop-shadow(0 0 10px color-mix(in srgb, var(--color-neon-purple-100) 76%, transparent))
+    drop-shadow(0 0 6px color-mix(in srgb, var(--color-white) 28%, transparent));
+  animation: pixel-dot-track-b 8s steps(8, end) infinite 1.4s;
+}
+
+main::after {
+  opacity: 1;
+  background:
+    linear-gradient(color-mix(in srgb, var(--color-white) 92%, transparent), color-mix(in srgb, var(--color-white) 92%, transparent)) 96px calc(100% - 160px) / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-neon-purple-100) 90%, transparent), color-mix(in srgb, var(--color-neon-purple-100) 90%, transparent)) calc(50% - 160px) 96px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-bright-cyan-glow-100) 84%, transparent), color-mix(in srgb, var(--color-bright-cyan-glow-100) 84%, transparent)) calc(50% - 16px) calc(100% - 224px) / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-bright-cyan-glow-100) 96%, transparent), color-mix(in srgb, var(--color-bright-cyan-glow-100) 96%, transparent)) calc(50% + 32px) calc(100% - 320px) / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-white) 80%, transparent), color-mix(in srgb, var(--color-white) 80%, transparent)) calc(50% + 160px) 224px / 3px 3px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--color-white) 88%, transparent), color-mix(in srgb, var(--color-white) 88%, transparent)) calc(50% + 224px) 128px / 3px 3px no-repeat;
+  filter:
+    drop-shadow(0 0 10px color-mix(in srgb, var(--color-bright-cyan-glow-100) 78%, transparent))
+    drop-shadow(0 0 6px color-mix(in srgb, var(--color-white) 30%, transparent));
+  animation: pixel-dot-track-c 8s steps(8, end) infinite 2.8s;
+}
+
+main > :not(header) {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  body::after,
+  main::before,
+  main::after {
+    animation: none;
+  }
 }
